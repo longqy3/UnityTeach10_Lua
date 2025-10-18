@@ -1,0 +1,31 @@
+ManifestFileVersion: 0
+CRC: 2826712756
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: f3962b7f38369c937b78c8014c6a961b
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: b90360021f95c293bf3f1bef88434a62
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: f3962b7f38369c937b78c8014c6a961b
+HashAppended: 0
+ClassTypes:
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 213
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/New Material.mat
+- "Assets/ArtRes/UI/\u901A\u7528\u8D44\u6E90/quanlity_2.png"
+- "Assets/ArtRes/UI/\u901A\u7528\u8D44\u6E90/quanlity_3.png"
+- "Assets/ArtRes/UI/\u901A\u7528\u8D44\u6E90/quanlity_5.png"
+- "Assets/ArtRes/UI/\u901A\u7528\u8D44\u6E90/quanlity_1.png"
+- "Assets/ArtRes/UI/\u901A\u7528\u8D44\u6E90/quanlity_4.png"
+Dependencies: []

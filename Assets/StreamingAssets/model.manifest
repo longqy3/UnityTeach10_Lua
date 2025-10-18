@@ -1,0 +1,33 @@
+ManifestFileVersion: 0
+CRC: 2393510212
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: 13c4423e524224feaaf31f2bf012fd1d
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 48f9e47804cc6149eb45c38c55466448
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: 13c4423e524224feaaf31f2bf012fd1d
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 65
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- Assets/Resources/Cube.prefab
+Dependencies:
+- D:/ProgramData/Unityproject/UnityTeach10_Lua/AssetBundles/PC/picture
